@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-11-28T21:16:04.946184+00:00",
+  "checked_at_utc": "2026-11-29T11:40:57.547490+00:00",
   "checks": {
     "deadline": {
       "status": "ok",
-      "day": "2026-11-29",
-      "message": "The forecast for 2026-11-29 was made at 06:06, before 12:00."
+      "day": "2026-11-30",
+      "message": "The forecast for 2026-11-30 was made at 06:05, before 12:00."
     },
     "error": {
       "status": "alert",
@@ -27,39 +27,39 @@
       "month": 11,
       "limit": 0.25,
       "psi": {
-        "price_lag_24h": 2.6597962136032924,
-        "price_lag_48h": 2.422448411870949,
-        "price_lag_168h": 2.7819397621564033,
-        "prev_day_mean": 5.582896216453762,
-        "prev_day_min": 5.256959918650897,
-        "prev_day_max": 5.582896216453762,
+        "price_lag_24h": 4.268537713082545,
+        "price_lag_48h": 2.7532322658325104,
+        "price_lag_168h": 2.75467062553176,
+        "prev_day_mean": 6.26904005290024,
+        "prev_day_min": 6.135063519644343,
+        "prev_day_max": 6.26904005290024,
         "prev_day_std": 3.6357645779344114,
         "prev_7d_mean": 8.283089355027482,
-        "temperature_2m": 2.4820064672016273,
-        "wind_speed_10m": 0.43384647034218726,
-        "precipitation": 0.18927186613449454,
-        "cloud_cover": 0.06915523371951213,
-        "shortwave_radiation": 0.07420635131390244
+        "temperature_2m": 3.8838902804747857,
+        "wind_speed_10m": 0.46666687294952514,
+        "precipitation": 0.1351576517580354,
+        "cloud_cover": 0.07711542010577843,
+        "shortwave_radiation": 0.07669790075691599
       },
       "drifted": [
         "prev_7d_mean",
         "prev_day_mean",
         "prev_day_max",
         "prev_day_min",
-        "prev_day_std",
-        "price_lag_168h",
         "price_lag_24h",
         "temperature_2m",
+        "prev_day_std",
+        "price_lag_168h",
         "price_lag_48h",
         "wind_speed_10m"
       ],
-      "message": "For information: these inputs differ from the same month in the test year: prev_7d_mean, prev_day_mean, prev_day_max, prev_day_min, prev_day_std, price_lag_168h, price_lag_24h, temperature_2m, price_lag_48h, wind_speed_10m."
+      "message": "For information: these inputs differ from the same month in the test year: prev_7d_mean, prev_day_mean, prev_day_max, prev_day_min, price_lag_24h, temperature_2m, prev_day_std, price_lag_168h, price_lag_48h, wind_speed_10m."
     }
   },
   "alerts": [
     {
       "title": "Monitoring alert: live error above limit",
-      "body": "LSTM MAE of the last 7 counted days: 0.428 SEK/kWh, above the limit of 0.319 (baseline: 0.473).\n\nChecked at 2026-11-28 21:16 UTC."
+      "body": "LSTM MAE of the last 7 counted days: 0.428 SEK/kWh, above the limit of 0.319 (baseline: 0.473).\n\nChecked at 2026-11-29 11:40 UTC."
     }
   ]
 }
