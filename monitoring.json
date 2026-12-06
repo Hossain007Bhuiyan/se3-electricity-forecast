@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-06T18:51:37.625683+00:00",
+  "checked_at_utc": "2026-12-06T21:28:30.996057+00:00",
   "checks": {
     "deadline": {
       "status": "ok",
@@ -58,7 +58,7 @@
   "alerts": [
     {
       "title": "Monitoring alert: live error above limit",
-      "body": "LSTM MAE of the last 7 counted days: 0.481 SEK/kWh, above the limit of 0.319 (baseline: 0.541).\n\nChecked at 2026-12-06 18:51 UTC."
+      "body": "LSTM MAE of the last 7 counted days: 0.481 SEK/kWh, above the limit of 0.319 (baseline: 0.541).\n\nChecked at 2026-12-06 21:28 UTC."
     }
   ]
 }
