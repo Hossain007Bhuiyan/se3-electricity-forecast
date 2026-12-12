@@ -1,25 +1,25 @@
 {
-  "checked_at_utc": "2026-12-11T11:41:05.909682+00:00",
+  "checked_at_utc": "2026-12-12T03:42:12.590331+00:00",
   "checks": {
     "deadline": {
       "status": "ok",
-      "day": "2026-12-12",
-      "message": "The forecast for 2026-12-12 was made at 02:32, before 12:00."
+      "day": "2026-12-13",
+      "message": "The forecast for 2026-12-13 was made at 00:30, before 12:00."
     },
     "error": {
       "status": "ok",
-      "days": 68,
-      "lstm_mae": 0.317788150888138,
-      "weekly_naive_mae": 0.4691087648809524,
+      "days": 69,
+      "lstm_mae": 0.26599449783677354,
+      "weekly_naive_mae": 0.49672151785714275,
       "limit": 0.3194472476255649,
-      "message": "LSTM MAE of the last 7 counted days: 0.318 SEK/kWh, within the limit of 0.319 (baseline: 0.469)."
+      "message": "LSTM MAE of the last 7 counted days: 0.266 SEK/kWh, within the limit of 0.319 (baseline: 0.497)."
     },
     "relative": {
       "status": "ok",
-      "days": 68,
-      "ratio": 0.6774295742881384,
+      "days": 69,
+      "ratio": 0.5355002516989281,
       "limit": 0.9598187730076034,
-      "message": "LSTM error of the last 7 counted days: 0.68 times the baseline's error, within the limit of 0.96."
+      "message": "LSTM error of the last 7 counted days: 0.54 times the baseline's error, within the limit of 0.96."
     },
     "drift": {
       "status": "info",
@@ -29,31 +29,31 @@
       "psi": {
         "price_lag_24h": 5.953292339881733,
         "price_lag_48h": 6.393705300711463,
-        "price_lag_168h": 6.424418853744375,
+        "price_lag_168h": 7.3022968780364215,
         "prev_day_mean": 7.76516008228813,
         "prev_day_min": 6.902709359735662,
         "prev_day_max": 7.76516008228813,
-        "prev_day_std": 3.8849448995780427,
+        "prev_day_std": 3.8197298316064394,
         "prev_7d_mean": 7.76516008228813,
-        "temperature_2m": 1.7644418495637764,
-        "wind_speed_10m": 0.5180047423329547,
-        "precipitation": 0.027779460273279072,
-        "cloud_cover": 0.22575994664021395,
-        "shortwave_radiation": 0.023620442019265685
+        "temperature_2m": 1.2116678158147973,
+        "wind_speed_10m": 0.5481956765174573,
+        "precipitation": 0.0639000660822674,
+        "cloud_cover": 0.2288187432818893,
+        "shortwave_radiation": 0.018464444122272522
       },
       "drifted": [
         "prev_day_mean",
         "prev_day_max",
         "prev_7d_mean",
-        "prev_day_min",
         "price_lag_168h",
+        "prev_day_min",
         "price_lag_48h",
         "price_lag_24h",
         "prev_day_std",
         "temperature_2m",
         "wind_speed_10m"
       ],
-      "message": "For information: these inputs differ from the same month in the test year: prev_day_mean, prev_day_max, prev_7d_mean, prev_day_min, price_lag_168h, price_lag_48h, price_lag_24h, prev_day_std, temperature_2m, wind_speed_10m."
+      "message": "For information: these inputs differ from the same month in the test year: prev_day_mean, prev_day_max, prev_7d_mean, price_lag_168h, prev_day_min, price_lag_48h, price_lag_24h, prev_day_std, temperature_2m, wind_speed_10m."
     }
   },
   "alerts": []
