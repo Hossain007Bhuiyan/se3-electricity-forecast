@@ -1,25 +1,25 @@
 {
-  "checked_at_utc": "2026-12-12T11:40:58.853322+00:00",
+  "checked_at_utc": "2026-12-13T02:17:15.393666+00:00",
   "checks": {
     "deadline": {
       "status": "ok",
-      "day": "2026-12-13",
-      "message": "The forecast for 2026-12-13 was made at 00:30, before 12:00."
+      "day": "2026-12-14",
+      "message": "The forecast for 2026-12-14 was made at 01:06, before 12:00."
     },
     "error": {
       "status": "ok",
-      "days": 69,
-      "lstm_mae": 0.26599449783677354,
-      "weekly_naive_mae": 0.49672151785714275,
+      "days": 70,
+      "lstm_mae": 0.2825295775697219,
+      "weekly_naive_mae": 0.4478177976190477,
       "limit": 0.3194472476255649,
-      "message": "LSTM MAE of the last 7 counted days: 0.266 SEK/kWh, within the limit of 0.319 (baseline: 0.497)."
+      "message": "LSTM MAE of the last 7 counted days: 0.283 SEK/kWh, within the limit of 0.319 (baseline: 0.448)."
     },
     "relative": {
       "status": "ok",
-      "days": 69,
-      "ratio": 0.5355002516989281,
+      "days": 70,
+      "ratio": 0.6309029678406526,
       "limit": 0.9598187730076034,
-      "message": "LSTM error of the last 7 counted days: 0.54 times the baseline's error, within the limit of 0.96."
+      "message": "LSTM error of the last 7 counted days: 0.63 times the baseline's error, within the limit of 0.96."
     },
     "drift": {
       "status": "info",
@@ -29,16 +29,16 @@
       "psi": {
         "price_lag_24h": 5.953292339881733,
         "price_lag_48h": 6.393705300711463,
-        "price_lag_168h": 7.3022968780364215,
+        "price_lag_168h": 7.292547507650967,
         "prev_day_mean": 7.76516008228813,
         "prev_day_min": 6.902709359735662,
         "prev_day_max": 7.76516008228813,
-        "prev_day_std": 3.8197298316064394,
+        "prev_day_std": 4.5877999356804455,
         "prev_7d_mean": 7.76516008228813,
-        "temperature_2m": 1.2116678158147973,
-        "wind_speed_10m": 0.5481956765174573,
-        "precipitation": 0.0639000660822674,
-        "cloud_cover": 0.2288187432818893,
+        "temperature_2m": 1.1066045575592736,
+        "wind_speed_10m": 0.44162478281668527,
+        "precipitation": 0.06040911923092682,
+        "cloud_cover": 0.24497955403587274,
         "shortwave_radiation": 0.018464444122272522
       },
       "drifted": [
