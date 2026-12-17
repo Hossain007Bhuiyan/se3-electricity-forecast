@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-16T21:54:28.814173+00:00",
+  "checked_at_utc": "2026-12-17T11:40:58.939574+00:00",
   "checks": {
     "deadline": {
       "status": "ok",
-      "day": "2026-12-17",
-      "message": "The forecast for 2026-12-17 was made at 01:29, before 12:00."
+      "day": "2026-12-18",
+      "message": "The forecast for 2026-12-18 was made at 06:06, before 12:00."
     },
     "error": {
       "status": "alert",
@@ -35,11 +35,11 @@
         "prev_day_max": 7.76516008228813,
         "prev_day_std": 3.7678635866483945,
         "prev_7d_mean": 7.76516008228813,
-        "temperature_2m": 1.292811423372746,
-        "wind_speed_10m": 0.2856122953041368,
+        "temperature_2m": 1.2236248462051509,
+        "wind_speed_10m": 0.18947115083835106,
         "precipitation": 0.0947616847618595,
-        "cloud_cover": 0.2351238777053039,
-        "shortwave_radiation": 0.02227384375839556
+        "cloud_cover": 0.21747213382260966,
+        "shortwave_radiation": 0.015912799818989045
       },
       "drifted": [
         "prev_day_mean",
@@ -50,16 +50,15 @@
         "price_lag_48h",
         "price_lag_168h",
         "prev_day_std",
-        "temperature_2m",
-        "wind_speed_10m"
+        "temperature_2m"
       ],
-      "message": "For information: these inputs differ from the same month in the test year: prev_day_mean, prev_day_max, prev_7d_mean, prev_day_min, price_lag_24h, price_lag_48h, price_lag_168h, prev_day_std, temperature_2m, wind_speed_10m."
+      "message": "For information: these inputs differ from the same month in the test year: prev_day_mean, prev_day_max, prev_7d_mean, prev_day_min, price_lag_24h, price_lag_48h, price_lag_168h, prev_day_std, temperature_2m."
     }
   },
   "alerts": [
     {
       "title": "Monitoring alert: live error above limit",
-      "body": "LSTM MAE of the last 7 counted days: 0.405 SEK/kWh, above the limit of 0.319 (baseline: 0.493).\n\nChecked at 2026-12-16 21:54 UTC."
+      "body": "LSTM MAE of the last 7 counted days: 0.405 SEK/kWh, above the limit of 0.319 (baseline: 0.493).\n\nChecked at 2026-12-17 11:40 UTC."
     }
   ]
 }
