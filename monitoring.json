@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T11:41:08.405692+00:00",
+  "checked_at_utc": "2026-12-19T15:35:47.076136+00:00",
   "checks": {
     "deadline": {
       "status": "ok",
@@ -8,18 +8,18 @@
     },
     "error": {
       "status": "alert",
-      "days": 76,
-      "lstm_mae": 0.4315109024263587,
-      "weekly_naive_mae": 0.5379411011904761,
+      "days": 77,
+      "lstm_mae": 0.44510728699195135,
+      "weekly_naive_mae": 0.539428988095238,
       "limit": 0.3194472476255649,
-      "message": "LSTM MAE of the last 7 counted days: 0.432 SEK/kWh, above the limit of 0.319 (baseline: 0.538)."
+      "message": "LSTM MAE of the last 7 counted days: 0.445 SEK/kWh, above the limit of 0.319 (baseline: 0.539)."
     },
     "relative": {
       "status": "ok",
-      "days": 76,
-      "ratio": 0.8021526919423243,
+      "days": 77,
+      "ratio": 0.82514528661809,
       "limit": 0.9598187730076034,
-      "message": "LSTM error of the last 7 counted days: 0.80 times the baseline's error, within the limit of 0.96."
+      "message": "LSTM error of the last 7 counted days: 0.83 times the baseline's error, within the limit of 0.96."
     },
     "drift": {
       "status": "info",
@@ -58,7 +58,7 @@
   "alerts": [
     {
       "title": "Monitoring alert: live error above limit",
-      "body": "LSTM MAE of the last 7 counted days: 0.432 SEK/kWh, above the limit of 0.319 (baseline: 0.538).\n\nChecked at 2026-12-19 11:41 UTC."
+      "body": "LSTM MAE of the last 7 counted days: 0.445 SEK/kWh, above the limit of 0.319 (baseline: 0.539).\n\nChecked at 2026-12-19 15:35 UTC."
     }
   ]
 }
