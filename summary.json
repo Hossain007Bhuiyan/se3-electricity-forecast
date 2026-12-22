@@ -1,13 +1,13 @@
 {
-  "hours": 1897,
-  "days": 79,
-  "lstm_mae": 0.38426799197464945,
-  "weekly_naive_mae": 0.5997849578281498,
-  "rel_mae": 0.6406762739867674,
-  "range_hours": 1729,
-  "range_coverage": 0.5511856564488143,
-  "range_width": 0.6545294527710976,
-  "adaptive_hours": 1609,
-  "adaptive_coverage": 0.8098197638284649,
-  "adaptive_width": 1.3093197319156054
+  "hours": 1921,
+  "days": 80,
+  "lstm_mae": 0.3855237338394541,
+  "weekly_naive_mae": 0.5992163742842269,
+  "rel_mae": 0.6433798380425904,
+  "range_hours": 1753,
+  "range_coverage": 0.5476326297775242,
+  "range_width": 0.6545294527710975,
+  "adaptive_hours": 1633,
+  "adaptive_coverage": 0.8028169014084507,
+  "adaptive_width": 1.3058789807019517
 }
