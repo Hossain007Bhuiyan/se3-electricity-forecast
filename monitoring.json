@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T11:40:59.927414+00:00",
+  "checked_at_utc": "2026-12-22T17:40:09.555677+00:00",
   "checks": {
     "deadline": {
       "status": "ok",
@@ -7,19 +7,19 @@
       "message": "The forecast for 2026-12-23 was made at 06:06, before 12:00."
     },
     "error": {
-      "status": "ok",
-      "days": 79,
-      "lstm_mae": 0.29572925102654646,
-      "weekly_naive_mae": 0.38755805059523807,
+      "status": "alert",
+      "days": 80,
+      "lstm_mae": 0.3424052170568097,
+      "weekly_naive_mae": 0.44488425595238096,
       "limit": 0.3194472476255649,
-      "message": "LSTM MAE of the last 7 counted days: 0.296 SEK/kWh, within the limit of 0.319 (baseline: 0.388)."
+      "message": "LSTM MAE of the last 7 counted days: 0.342 SEK/kWh, above the limit of 0.319 (baseline: 0.445)."
     },
     "relative": {
       "status": "ok",
-      "days": 79,
-      "ratio": 0.7630579485378908,
+      "days": 80,
+      "ratio": 0.7696501111818614,
       "limit": 0.9598187730076034,
-      "message": "LSTM error of the last 7 counted days: 0.76 times the baseline's error, within the limit of 0.96."
+      "message": "LSTM error of the last 7 counted days: 0.77 times the baseline's error, within the limit of 0.96."
     },
     "drift": {
       "status": "info",
@@ -57,5 +57,10 @@
       "message": "For information: these inputs differ from the same month in the test year: prev_day_mean, prev_day_min, prev_day_max, prev_7d_mean, price_lag_24h, price_lag_168h, price_lag_48h, prev_day_std, cloud_cover, temperature_2m, precipitation."
     }
   },
-  "alerts": []
+  "alerts": [
+    {
+      "title": "Monitoring alert: live error above limit",
+      "body": "LSTM MAE of the last 7 counted days: 0.342 SEK/kWh, above the limit of 0.319 (baseline: 0.445).\n\nChecked at 2026-12-22 17:40 UTC."
+    }
+  ]
 }
