@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-21T21:49:21.722372+00:00",
+  "checked_at_utc": "2026-12-22T11:40:59.927414+00:00",
   "checks": {
     "deadline": {
       "status": "ok",
-      "day": "2026-12-22",
-      "message": "The forecast for 2026-12-22 was made at 06:05, before 12:00."
+      "day": "2026-12-23",
+      "message": "The forecast for 2026-12-23 was made at 06:06, before 12:00."
     },
     "error": {
       "status": "ok",
@@ -27,34 +27,34 @@
       "month": 12,
       "limit": 0.25,
       "psi": {
-        "price_lag_24h": 5.585085978988324,
+        "price_lag_24h": 7.127440066246571,
         "price_lag_48h": 5.584114380086813,
-        "price_lag_168h": 5.6943809819379645,
+        "price_lag_168h": 5.714979279089403,
         "prev_day_mean": 7.76516008228813,
-        "prev_day_min": 6.902709359735662,
+        "prev_day_min": 7.76516008228813,
         "prev_day_max": 7.76516008228813,
-        "prev_day_std": 3.771316854761158,
+        "prev_day_std": 3.8011456410752826,
         "prev_7d_mean": 7.76516008228813,
-        "temperature_2m": 1.0620383638339446,
-        "wind_speed_10m": 0.09807533823882134,
-        "precipitation": 0.27855684729724656,
-        "cloud_cover": 0.6377689105238774,
-        "shortwave_radiation": 0.05220251786828418
+        "temperature_2m": 1.038800496123294,
+        "wind_speed_10m": 0.10124937181317042,
+        "precipitation": 0.2918403715633609,
+        "cloud_cover": 1.15457295546364,
+        "shortwave_radiation": 0.06564970044680667
       },
       "drifted": [
         "prev_day_mean",
+        "prev_day_min",
         "prev_day_max",
         "prev_7d_mean",
-        "prev_day_min",
-        "price_lag_168h",
         "price_lag_24h",
+        "price_lag_168h",
         "price_lag_48h",
         "prev_day_std",
-        "temperature_2m",
         "cloud_cover",
+        "temperature_2m",
         "precipitation"
       ],
-      "message": "For information: these inputs differ from the same month in the test year: prev_day_mean, prev_day_max, prev_7d_mean, prev_day_min, price_lag_168h, price_lag_24h, price_lag_48h, prev_day_std, temperature_2m, cloud_cover, precipitation."
+      "message": "For information: these inputs differ from the same month in the test year: prev_day_mean, prev_day_min, prev_day_max, prev_7d_mean, price_lag_24h, price_lag_168h, price_lag_48h, prev_day_std, cloud_cover, temperature_2m, precipitation."
     }
   },
   "alerts": []
