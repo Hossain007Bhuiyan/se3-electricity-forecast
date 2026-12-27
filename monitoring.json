@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-26T18:19:04.273763+00:00",
+  "checked_at_utc": "2026-12-27T11:40:59.890607+00:00",
   "checks": {
     "deadline": {
       "status": "ok",
-      "day": "2026-12-27",
-      "message": "The forecast for 2026-12-27 was made at 06:05, before 12:00."
+      "day": "2026-12-28",
+      "message": "The forecast for 2026-12-28 was made at 06:05, before 12:00."
     },
     "error": {
       "status": "ok",
@@ -27,19 +27,19 @@
       "month": 12,
       "limit": 0.25,
       "psi": {
-        "price_lag_24h": 3.918991122526279,
-        "price_lag_48h": 4.766230561580712,
-        "price_lag_168h": 4.772590580161787,
-        "prev_day_mean": 6.902709359735662,
-        "prev_day_min": 5.197197805919234,
-        "prev_day_max": 6.0465243465133085,
-        "prev_day_std": 3.825439271498013,
+        "price_lag_24h": 3.5381991982228413,
+        "price_lag_48h": 3.6437963695034625,
+        "price_lag_168h": 4.786384687541223,
+        "prev_day_mean": 6.713709733355614,
+        "prev_day_min": 5.022629945850468,
+        "prev_day_max": 5.864383192761538,
+        "prev_day_std": 3.093038816684105,
         "prev_7d_mean": 7.76516008228813,
-        "temperature_2m": 0.39714878711524965,
-        "wind_speed_10m": 0.10030316143215189,
-        "precipitation": 0.07868896218188697,
-        "cloud_cover": 1.1359845624753677,
-        "shortwave_radiation": 0.05725042742031219
+        "temperature_2m": 0.6876008150903288,
+        "wind_speed_10m": 0.06650383235706779,
+        "precipitation": 0.10326585529175102,
+        "cloud_cover": 1.1951693917865502,
+        "shortwave_radiation": 0.07577516356831239
       },
       "drifted": [
         "prev_7d_mean",
