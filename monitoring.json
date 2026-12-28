@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-28T21:06:52.017561+00:00",
+  "checked_at_utc": "2026-12-28T23:29:51.601026+00:00",
   "checks": {
     "deadline": {
-      "status": "ok",
-      "day": "2026-12-29",
-      "message": "The forecast for 2026-12-29 was made at 06:05, before 12:00."
+      "status": "waiting",
+      "day": "2026-12-30",
+      "message": "The forecast for 2026-12-30 has not been made yet. It is still before 12:00."
     },
     "error": {
       "status": "ok",
