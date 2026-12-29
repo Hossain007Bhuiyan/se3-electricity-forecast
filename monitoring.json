@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-29T11:41:03.459337+00:00",
+  "checked_at_utc": "2026-12-29T18:16:59.599537+00:00",
   "checks": {
     "deadline": {
       "status": "ok",
@@ -8,18 +8,18 @@
     },
     "error": {
       "status": "ok",
-      "days": 86,
-      "lstm_mae": 0.19693527218503956,
-      "weekly_naive_mae": 0.8104419642857142,
+      "days": 87,
+      "lstm_mae": 0.16695346382477202,
+      "weekly_naive_mae": 0.8112495833333333,
       "limit": 0.3194472476255649,
-      "message": "LSTM MAE of the last 7 counted days: 0.197 SEK/kWh, within the limit of 0.319 (baseline: 0.810)."
+      "message": "LSTM MAE of the last 7 counted days: 0.167 SEK/kWh, within the limit of 0.319 (baseline: 0.811)."
     },
     "relative": {
       "status": "ok",
-      "days": 86,
-      "ratio": 0.24299737780558922,
+      "days": 87,
+      "ratio": 0.2057979039431725,
       "limit": 0.9598187730076034,
-      "message": "LSTM error of the last 7 counted days: 0.24 times the baseline's error, within the limit of 0.96."
+      "message": "LSTM error of the last 7 counted days: 0.21 times the baseline's error, within the limit of 0.96."
     },
     "drift": {
       "status": "info",
